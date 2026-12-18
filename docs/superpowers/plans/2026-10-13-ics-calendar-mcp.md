@@ -461,7 +461,7 @@
 
 **Interfaces:**
 - Consumes: complete local repository from Tasks 1–8.
-- Produces: public GitHub repository `mihirkavi/ics-calendar-mcp` with verified metadata and passing CI, plus one authenticated private production deployment containing seven secret-backed feeds.
+- Produces: public GitHub repository `mihirkavi/ICSCalendarMCP` with verified metadata and passing CI, plus one authenticated private production deployment containing seven secret-backed feeds.
 
 - [ ] **Step 1: Run pre-publication secret and history review**
 
@@ -479,7 +479,7 @@
 
 - [ ] **Step 4: Create and push the public GitHub repository**
 
-  Run `gh repo create mihirkavi/ics-calendar-mcp --public --source=. --remote=origin --push --description "Privacy-first, read-only MCP server for ICS calendar availability and free-slot discovery"`. Do not configure a homepage because no public project page exists.
+  Run `gh repo create mihirkavi/ICSCalendarMCP --public --source=. --remote=origin --push --description "Privacy-first, read-only MCP server for ICS calendar availability and free-slot discovery"`. Do not configure a homepage because no public project page exists.
 
 - [ ] **Step 5: Set topics and verify live metadata**
 
